@@ -6,7 +6,7 @@ name = "pypi"
 [packages]
 bleak = ">=0.10"
 bleak_retry_connector = "*"
-cryptography = ">=3.4"
+cryptography = ">=50.0.0"
 httpx = ">=0.17"
 
 [dev-packages]
